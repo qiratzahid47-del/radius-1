@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.parent {
+    width: 70%;
+    height: 200vh;
+    background-color: blueviolet;
+}
+
+.child {
+    width: 70%;
+    background-color: bisque;
+    height: 70%;
+}
+
+.child2 {
+   width: 70%;
+    background-color: rgb(196, 255, 232);
+    height: 200px;
+} 
+
+.child3 {
+    width: 200px;
+    height: 200px;
+    background-color: darkgoldenrod;
+    margin: 50px;
+    border-radius: 50%;
+    border: 2px solid plum;
+    transition: all 0.03 linear;
+}
+
+.child3:hover{
+    background-color: cadetblue;
+    /* transform: traslateX(-20%);
+    transform: traslateX(-20%); */
+    transform: scale(1.1);
+}
+
+
